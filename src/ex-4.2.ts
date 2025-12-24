@@ -1,5 +1,11 @@
 function processData(data: unknown): string {
-  return data.toUpperCase();
+  let result = ""
+  if(typeof data === "string"){
+    return result = data.toUpperCase();
+  }else {
+    return result = "Not a string"
+  }
+  
 }
 
 console.log(processData("hello")); // ควรได้ "HELLO"

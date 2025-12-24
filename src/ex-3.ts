@@ -95,6 +95,8 @@ const ordersSample = [
 
 //Start Coding Here
 
+
+
 const totalShipped = totalByStatusWithDiscount(orders, "shipped");
 console.log("Total for shipped orders with discount:", totalShipped);
 
